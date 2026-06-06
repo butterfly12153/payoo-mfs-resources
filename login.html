@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- daisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="./style/style.css" />
+    <title>login form</title>
+  </head>
+  <body class="bg-gray-100">
+    <header
+      class="container mx-auto flex flex-col justify-center items-center h-dvh"
+    >
+      <!-- image -->
+      <div class="flex flex-col relative h-1/6">
+        <div><img class="" src="./image/bg.png" alt="" /></div>
+        <div
+          class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
+        >
+          <img class="w-3/4" src="./image/Group.png" alt="" />
+        </div>
+      </div>
+
+      <!--login form -->
+      <div class="card w-96 mx-auto bg-white shadow-lg">
+        <div class="card-body py-16">
+          <fieldset class="fieldset">
+            <label class="label font-semibold text-lg text-black"
+              >Mobile Number</label
+            >
+            <input
+              id="mobile-number"
+              type="number"
+              value="01365784386"
+              class="input rounded-4xl mb-4 text-lg outline-none"
+              placeholder="Enter your number"
+            />
+            <label class="label font-semibold text-lg text-black"
+              >4 Digit Pin</label
+            >
+            <input
+              id="pin"
+              type="password"
+              class="input rounded-4xl text-lg outline-none"
+              placeholder="Enter 4 digit pin"
+            />
+            <button
+              id="login-button"
+              class="btn bg-blue-500 text-white text-lg mt-4 rounded-4xl w-[96%]"
+            >
+              Login
+            </button>
+          </fieldset>
+        </div>
+      </div>
+    </header>
+    <script src="./javascript/login.js"></script>
+  </body>
+</html>

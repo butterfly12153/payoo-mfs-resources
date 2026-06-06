@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Boxicon -->
+    <!-- Basic Icons -->
+    <link
+      href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <!-- Filled Icons -->
+    <link
+      href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css"
+      rel="stylesheet"
+    />
+    <!-- Brand Icons -->
+    <link
+      href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css"
+      rel="stylesheet"
+    />
+    <!-- daisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="./style/style.css" />
+
+    <title>home</title>
+  </head>
+
+  <body class="bg-gray-100 h-[220vh] p-4 my-0">
+    <header class="container mx-auto">
+      <nav class="flex items-center justify-between py-8 border-gray-400">
+        <div class="flex justify-center items-center">
+          <img src="./image/Group.png" alt="" />
+          <div>
+            <h1 class="font-bold text-3xl">
+              $ <span id="main-balance">45000</span>
+            </h1>
+            <p class="text-2xl">Available Balance</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <button
+            id="main-menu"
+            class="text-2xl flex justify-center items-center gap-2 btn"
+          >
+            <i class="bx bx-caret-left"></i> Main Menu
+          </button>
+
+          <button
+            id="log-out"
+            class="text-2xl flex justify-center items-center gap-2 btn"
+          >
+            <i class="bx bx-arrow-out-left-square-half"></i> Log out
+          </button>
+        </div>
+      </nav>
+      <hr />
+    </header>
+
+    <main class="container mx-auto">
+      <!-- welcome to Payooo -->
+      <section>
+        <div class="py-8 rounded-2xl my-4 p-2">
+          <h1 class="text-3xl font-bold pb-4">🔥Welcome to Payooo!</h1>
+          <p class="text-xl pl-4">
+            Enjoy easy and convenient financial services with us. <br />
+            Cashout charge is low and
+          </p>
+        </div>
+      </section>
+
+      <!-- option box section -->
+      <section id="options-container" class="grid grid-cols-3 gap-4">
+        <!-- card 1 -->
+        <div
+          id="add-money-option"
+          data-form-id="add-money-form"
+          class="card bg-base-100 shadow-lg rounded-2xl items-center justify-center py-12 border"
+        >
+          <img src="./image/wallet1.png" class="rounded-xl w-16 pb-4" />
+          <h2 class="card-title">Add Money</h2>
+        </div>
+
+        <!-- 2 -->
+        <div
+          id="cashout"
+          data-form-id="cash-out-form"
+          class="card bg-base-100 shadow-lg rounded-2xl items-center justify-center py-12 border"
+        >
+          <img src="./image/send1.png" class="rounded-xl w-16 pb-4" />
+          <h2 class="card-title">Cashout</h2>
+        </div>
+
+        <!-- 3 -->
+        <div
+          id="transfer-money"
+          data-form-id="transfer-money-form"
+          class="card bg-base-100 shadow-lg rounded-2xl items-center justify-center py-12 border"
+        >
+          <img src="./image/money1.png" class="rounded-xl w-16 pb-4" />
+          <h2 class="card-title">Transfer Money</h2>
+        </div>
+
+        <!-- 4 -->
+        <div
+          id="get-bonus"
+          data-form-id="get-bonus-form"
+          class="card bg-base-100 shadow-lg rounded-2xl items-center justify-center py-12 border"
+        >
+          <img src="./image/bonus1.png" class="rounded-xl w-16 pb-4" />
+          <h2 class="card-title">Get Bonus</h2>
+        </div>
+
+        <!-- 5 -->
+        <div
+          id="pay-bill"
+          data-form-id="pay-bill-form"
+          class="card bg-base-100 shadow-lg rounded-2xl items-center justify-center py-12 border"
+        >
+          <img src="./image/purse1.png" class="rounded-xl w-16 pb-4" />
+          <h2 class="card-title">Pay Bill</h2>
+        </div>
+
+        <!-- 6 -->
+        <div
+          id="transactions"
+          data-form-id="transactions-form"
+          class="card bg-base-100 shadow-lg rounded-2xl items-center justify-center py-12 border"
+        >
+          <img src="./image/transaction1.png" class="rounded-xl w-16 pb-4" />
+          <h2 class="card-title">Transactions</h2>
+        </div>
+      </section>
+
+      <!-- All Forms -->
+      <section id="forms">
+        <!-- add money -->
+        <section class="form" id="add-money-form">
+          <div class="flex flex-col py-16">
+            <div class="card shadow-lg w-3/4 mx-auto border">
+              <div class="card-body">
+                <form>
+                  <fieldset class="fieldset">
+                    <h1 class="label text-2xl text-black font-bold">
+                      Add Money
+                    </h1>
+                    <br />
+
+                    <!-- select -->
+                    <label class="label text-2xl text-black"
+                      >Select A Bank</label
+                    >
+                    <select
+                      class="w-full select rounded-3xl outline-nonev text-2xl"
+                    >
+                      <option disabled selected>Select back</option>
+                      <option>Bkash</option>
+                      <option>Nagat</option>
+                      <option>DBBL</option>
+                    </select>
+                    <br />
+
+                    <!-- Bank Account Number -->
+                    <label class="label text-2xl text-black"
+                      >Bank Account Number</label
+                    >
+                    <input
+                      value="13510502158"
+                      type="number"
+                      class="w-full input text-2xl rounded-3xl outline-none py-6"
+                      placeholder="Enter 11 digit account number"
+                    />
+                    <br />
+                    <!-- Amount -->
+                    <label class="label text-2xl text-black"
+                      >Amount to Add</label
+                    >
+                    <input
+                      id="amount"
+                      type="number"
+                      class="w-full input text-2xl rounded-3xl outline-none py-6"
+                      placeholder="Add Amount to withdraw"
+                    />
+                    <br />
+
+                    <!-- Pin -->
+                    <label class="label text-2xl text-black">Pin Number</label>
+                    <input
+                      id="pin-number"
+                      type="password"
+                      class="w-full input text-2xl rounded-3xl outline-none py-6"
+                      placeholder="Enter 4 digit pin number"
+                    />
+
+                    <!-- button -->
+                    <button
+                      id="add-money-btn"
+                      class="btn bg-blue-500 text-white p-6 mt-4 text-2xl rounded-4xl"
+                    >
+                      Add Money
+                    </button>
+                  </fieldset>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!--cashout form -->
+        <section class="form" id="cash-out-form">
+          <div class="flex flex-col py-16">
+            <div class="card shadow-lg w-3/4 mx-auto border">
+              <div class="card-body">
+                <fieldset class="fieldset">
+                  <!-- form -->
+                  <h1 class="label text-2xl text-black font-bold">Cash Out</h1>
+                  <br />
+                  <label class="label text-2xl text-black">Agent Number</label>
+                  <input
+                    type="email"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Enter 11 digit number"
+                  />
+                  <br />
+                  <label class="label text-2xl text-black">Amount</label>
+                  <input
+                    type="email"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Add Amount to withdraw"
+                  />
+                  <br />
+                  <label class="label text-2xl text-black">Pin Number</label>
+                  <input
+                    type="password"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Enter 4 digit pin number"
+                  />
+                  <button
+                    id="withdraw-money"
+                    class="btn bg-blue-500 text-white p-6 mt-4 text-2xl rounded-4xl"
+                  >
+                    Withdraw Money
+                  </button>
+                </fieldset>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Transfer Money -->
+        <section class="form" id="transfer-money-form">
+          <div class="flex flex-col py-16">
+            <div class="card shadow-lg w-3/4 mx-auto border">
+              <div class="card-body">
+                <fieldset class="fieldset">
+                  <!-- select -->
+
+                  <h1 class="label text-2xl text-black font-bold">
+                    Transfer Money
+                  </h1>
+                  <br />
+                  <!-- form -->
+                  <label class="label text-2xl text-black"
+                    >User Account Number</label
+                  >
+                  <input
+                    type="email"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Enter 11 digit account number"
+                  />
+                  <br />
+                  <label class="label text-2xl text-black">Amount</label>
+                  <input
+                    type="email"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Add Amount to withdraw"
+                  />
+                  <br />
+                  <label class="label text-2xl text-black">Pin Number</label>
+                  <input
+                    type="password"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Enter 4 digit pin number"
+                  />
+                  <button
+                    id="send-now"
+                    class="btn bg-blue-500 text-white p-6 mt-4 text-2xl rounded-4xl"
+                  >
+                    Send Now
+                  </button>
+                </fieldset>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- get bonus -->
+        <section class="form" id="get-bonus-form">
+          <div class="flex flex-col py-16">
+            <div class="card shadow-lg w-3/4 mx-auto border">
+              <div class="card-body">
+                <fieldset class="fieldset">
+                  <!-- select -->
+
+                  <h1 class="label text-2xl text-black font-bold">Get Bonus</h1>
+                  <br />
+                  <!-- form -->
+                  <label class="label text-2xl text-black"
+                    >Enter Bonus Couponr</label
+                  >
+                  <input
+                    type="email"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Enter your coupon"
+                  />
+                  <br />
+                  <button
+                    id="get-bonus"
+                    class="btn bg-blue-500 text-white p-6 mt-4 text-2xl rounded-4xl"
+                  >
+                    Get Bonus
+                  </button>
+                </fieldset>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- pay bill -->
+        <section class="form" id="pay-bill-form">
+          <div class="flex flex-col py-16">
+            <div class="card shadow-lg w-3/4 mx-auto border">
+              <div class="card-body">
+                <fieldset class="fieldset">
+                  <!-- select -->
+                  <h1 class="label text-2xl text-black font-bold">Pay Bill</h1>
+                  <br />
+                  <label class="label text-2xl text-black">Select To Pay</label>
+                  <select
+                    class="w-full select rounded-3xl outline-nonev text-2xl"
+                  >
+                    <option disabled selected>Select back</option>
+                    <option>Bkash</option>
+                    <option>Nagat</option>
+                    <option>DBBL</option>
+                  </select>
+                  <br />
+                  <!-- form -->
+                  <label class="label text-2xl text-black"
+                    >Biller Account Number</label
+                  >
+                  <input
+                    type="email"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Enter account number"
+                  />
+                  <br />
+                  <label class="label text-2xl text-black">Amount to Pay</label>
+                  <input
+                    type="email"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Add Amount to pay"
+                  />
+                  <br />
+                  <label class="label text-2xl text-black">Pin Number</label>
+                  <input
+                    type="password"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Enter 4 digit pin number"
+                  />
+                  <button
+                    id="pay-now"
+                    class="btn bg-blue-500 text-white p-6 mt-4 text-2xl rounded-4xl"
+                  >
+                    Pay Now
+                  </button>
+                </fieldset>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- transactions -->
+        <section class="form" id="transactions-form">
+          <div class="flex flex-col py-16">
+            <div class="card shadow-lg w-3/4 mx-auto border">
+              <div class="card-body">
+                <fieldset class="fieldset">
+                  <!-- select -->
+                  <h1 class="label text-2xl text-black font-bold">
+                    Transaction History
+                  </h1>
+                  <br />
+                  <label class="label text-2xl text-black">Select A Bank</label>
+                  <select
+                    class="w-full select rounded-3xl outline-nonev text-2xl"
+                  >
+                    <option disabled selected>Select back</option>
+                    <option>Bkash</option>
+                    <option>Nagat</option>
+                    <option>DBBL</option>
+                  </select>
+                  <br />
+                  <!-- form -->
+                  <label class="label text-2xl text-black"
+                    >Bank Account Number</label
+                  >
+                  <input
+                    type="email"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Enter 11 digit account number"
+                  />
+                  <br />
+                  <label class="label text-2xl text-black">Amount to Add</label>
+                  <input
+                    type="email"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Add Amount to withdraw"
+                  />
+                  <br />
+                  <label class="label text-2xl text-black">Pin Number</label>
+                  <input
+                    type="password"
+                    class="w-full input text-2xl rounded-3xl outline-none py-6"
+                    placeholder="Enter 4 digit pin number"
+                  />
+                  <button
+                    id="history"
+                    class="btn bg-blue-500 text-white p-6 mt-4 text-2xl rounded-4xl"
+                  >
+                    History
+                  </button>
+                </fieldset>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./javascript/home.js"></script>
+    <script src="./javascript/toggle.js"></script>
+    <script src="./javascript/addmoney.js"></script>
+  </body>
+</html>
